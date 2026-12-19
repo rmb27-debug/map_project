@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>NYC Food Retail by ZIP Codes</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+
+<!--serif font for standard readability-->
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="dm-sans-font">
+
+<div class= "container">
+
+<h1>Food maps may reveal best location for Mamdani grocery stores in 2027</h1> 
+
+<!-- Don't forget to insert subhead here-->
+
+<h3 class="sub-heading">When breaking down the city's food retail, need appears highest in Harlem and parts of Queens</h3>
+
+<!--adding fig to hold the image-->
+
+<figure>
+
+<img src="images/bodega.jpg" alt="A corner store with yellow exterior paint and a white sign with red lettering that reads P.A. Grocery. In the windows signs advertising lotto tickets and an ATM machine are seen.">
+
+<figcaption> Small grocery stores like this corner store are common in the city, but offer limited options for fresh food.
+
+<!--Found this photo searching creative commons on google images. Use was indicated as allowed using the exact attribution link as pasted below-->
+
+<a href="https://www.flickr.com/photos/sodapop81/2544243756" title="Corner Store" class="ds-inline-link">Corner Store</a> by <a href="https://www.flickr.com/photos/sodapop81/" class="ds-inline-link">Jo Poon</a>, <a href="https://creativecommons.org/licenses/by-nd/2.0/deed.en" rel="license noopener noreferrer">CC BY-ND 2.0</a>
+
+</figcaption>
+
+</figure>
+
+<h6>December 18,2026 | By Rose Marina Boubion</h6>
+
+New York City has around 11,000 retail food stores, but not all are created equal. Mayor Mamdani ran on a platform to open city-run grocery stores, with <a href="https://www.npr.org/2026/07/28/g-s1-135938/mamdani-nyc-grocery-stores">5 forecast across the boroughs by the end of 2027</a>. Activist Karen Washington from the Bronx coined the term “food apartheid” to describe the unequal system of food in the city, to replace the term “food desert”. ““Desert” also makes us think of an empty, absolutely desolate place. But when we’re talking about these places, there is so much life and vibrancy and potential,” she said in an <a href="https://www.guernicamag.com/karen-washington-its-not-a-food-desert-its-food-apartheid/">interview</a> with Guernica Mag in 2018. 
+
+
+<!-- placing map within new div to make it easier to move around-->
+
+<div class="map"> 
+
+<iframe title="Count of grocery stores per NYC ZIP codes" aria-label="Choropleth map" id="datawrapper-chart-VdMsJ" src="https://datawrapper.dwcdn.net/VdMsJ/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="742" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
+</div>
+
+Splitting all the data on food retail stores in the city into two categories, grocery stores and delis or corner stores, the disparities are visible. Neighborhoods like Tremont in the Bronx (ZIP code 10457) contain only 8 grocery stores for a population of <a href= "https://data.census.gov/profile/10457?g=860XX00US10457">nearly 78,000</a>. In contrast, that same ZIP code contains 80 corner stores, coming to a 8 to 1 ratio of delis to grocery stores. This map highlights where gaps in access to fresh healthy food may exist, and where the Mamdani administration should aim to increase food access. 
+
+<div class="map">
+
+<iframe title="Map of deli-to-grocery-store ratio per NYC ZIP codes" aria-label="Choropleth map" id="datawrapper-chart-GysfH" src="https://datawrapper.dwcdn.net/GysfH/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="742" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
+</div>
+
+<h6>
+
+While there is no legal distinction between a grocery store and a deli or corner store, for the purpose of this data set, delis and corner stores are defined as food retail stores with a square footage of less than 4000 square feet. Grocery stores are defined as food retail stores with a square footage of over 4000 square feet. New City programs like <a href="https://zr.planning.nyc.gov/article-vi/chapter-3#63-00">FRESH</a> require qualifying grocery stores to be 6,000 square feet, and new City Hall <a href="https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8067925&GUID=4B449548-42FD-4F65-AE3F-67D26123F0A9">legislation</a> defines a deli as being under 4,000 square feet. Data that did not include information about square footage was omitted from the results. 
+
+</h6>
+</body>
+</html>
